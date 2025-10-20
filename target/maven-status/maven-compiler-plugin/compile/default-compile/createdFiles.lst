@@ -1,0 +1,7 @@
+com\mycompany\gamemodelad\CRUDOperation.class
+com\mycompany\gamemodelad\GameModelAD.class
+com\mycompany\gamemodelad\Categoria.class
+com\mycompany\gamemodelad\DBConnection.class
+com\mycompany\gamemodelad\Juego.class
+com\mycompany\gamemodelad\Partida.class
+com\mycompany\gamemodelad\Jugador.class
